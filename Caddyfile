@@ -1,0 +1,8 @@
+{$API_DOMAIN::80} {
+	reverse_proxy api:5000
+}
+
+# Contoh jika ingin menaruh proyek kedua di EC2 yang sama lewat Caddy ini:
+# project2.domainkamu.com {
+# 	reverse_proxy host.docker.internal:3000
+# }
